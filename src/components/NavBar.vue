@@ -26,14 +26,14 @@ watch(() => route.path, () => {
       </button>
 
       <nav class="nav-links" :class="{ open: menuOpen }">
-        <a href="#services" class="nav-link">Services</a>
-        <a href="#events" class="nav-link">Events</a>
+        <router-link to="/#services" class="nav-link">Services</router-link>
+        <router-link to="/#events" class="nav-link">Events</router-link>
         <a href="#" class="nav-link">Odoo</a>
         <router-link to="/company" class="nav-link">Our Company</router-link>
         <a href="#" class="nav-link">Careers</a>
       </nav>
 
-      <a href="#contact" class="cta-button">LET'S TALK</a>
+      <router-link to="/#contact" class="cta-button">LET'S TALK</router-link>
     </div>
   </header>
 </template>
