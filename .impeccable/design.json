@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-06-29T17:58:00Z",
+  "title": "Design System: ThinkBIT Solutions",
+  "extensions": {
+    "colorMeta": {
+      "primary": { "role": "primary", "displayName": "Deep Navy", "canonical": "#0A2540" },
+      "secondary": { "role": "secondary", "displayName": "Vibrant Orange", "canonical": "#F97316" },
+      "neutral-bg": { "role": "neutral", "displayName": "White", "canonical": "#FFFFFF" },
+      "neutral-alt": { "role": "neutral", "displayName": "Light Gray", "canonical": "#F3F4F6" },
+      "text-body": { "role": "neutral", "displayName": "Gray 700", "canonical": "#4B5563" },
+      "text-muted": { "role": "neutral", "displayName": "Gray 400", "canonical": "#9CA3AF" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero title only. Maximum impact." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles." },
+      "title": { "displayName": "Title", "purpose": "Card titles and event names." },
+      "body": { "displayName": "Body", "purpose": "Paragraph text, subtitles, descriptions." }
+    },
+    "shadows": [
+      { "name": "card-hover", "value": "0 4px 20px rgba(0,0,0,0.1)", "purpose": "Applied only on :hover to confirm interactivity." },
+      { "name": "nav-shadow", "value": "0 1px 3px rgba(0,0,0,0.08)", "purpose": "Subtle separation for sticky header." }
+    ],
+    "motion": [
+      { "name": "ease-standard", "value": "0.2s ease", "purpose": "Default easing for hover transitions." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "767px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary CTA",
+      "kind": "button",
+      "refersTo": "cta-primary",
+      "description": "Hero section INQUIRE NOW button. Orange pill shape, uppercase white text.",
+      "html": "<button class=\"ds-cta-primary\">INQUIRE NOW</button>",
+      "css": ".ds-cta-primary { background: #F97316; color: #fff; padding: 14px 36px; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; border: none; border-radius: 9999px; cursor: pointer; transition: opacity 0.2s ease; } .ds-cta-primary:hover { opacity: 0.9; }"
+    },
+    {
+      "name": "Service Card",
+      "kind": "card",
+      "refersTo": "service-card",
+      "description": "White card with 12px radius, 24px padding, hover shadow.",
+      "html": "<div class=\"ds-service-card\"><h3 class=\"ds-card-title\">Outsource teams</h3><p class=\"ds-card-desc\">We provide certified industry professionals...</p><a class=\"ds-card-link\">LEARN MORE</a></div>",
+      "css": ".ds-service-card { background: #fff; padding: 24px; border-radius: 12px; transition: box-shadow 0.3s; font-family: Inter, system-ui, sans-serif; } .ds-service-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.1); } .ds-card-title { font-size: 24px; font-weight: 600; line-height: 1.4; color: #0A2540; margin-bottom: 12px; } .ds-card-desc { font-size: 16px; color: #4B5563; line-height: 1.6; margin-bottom: 16px; } .ds-card-link { font-size: 14px; font-weight: 600; color: #F97316; letter-spacing: 0.5px; text-decoration: none; } .ds-card-link:hover { opacity: 0.7; }"
+    },
+    {
+      "name": "Nav Link",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Top navigation link with dropdown indicator.",
+      "html": "<nav><a class=\"ds-nav-link ds-has-dropdown\">Services</a></nav>",
+      "css": ".ds-nav-link { font-family: Inter, system-ui, sans-serif; font-size: 15px; font-weight: 500; color: #0A2540; text-decoration: none; cursor: pointer; } .ds-nav-link:hover { opacity: 0.7; } .ds-has-dropdown::after { content: '\\25BE'; margin-left: 4px; font-size: 12px; }"
+    },
+    {
+      "name": "Stat Display",
+      "kind": "custom",
+      "refersTo": "stat-display",
+      "description": "Large stat value with label, white on navy.",
+      "html": "<div class=\"ds-stat\"><span class=\"ds-stat-value\">600+</span><span class=\"ds-stat-label\">Projects</span></div>",
+      "css": ".ds-stat { text-align: center; font-family: Inter, system-ui, sans-serif; } .ds-stat-value { font-size: 48px; font-weight: 800; line-height: 1.1; color: #fff; display: block; } .ds-stat-label { font-size: 15px; color: #9CA3AF; display: block; margin-top: 8px; }"
+    },
+    {
+      "name": "Footer Link",
+      "kind": "nav",
+      "refersTo": "footer-link",
+      "description": "Footer navigation link, gray at rest, white on hover.",
+      "html": "<a class=\"ds-footer-link\">Our Company</a>",
+      "css": ".ds-footer-link { font-family: Inter, system-ui, sans-serif; font-size: 14px; color: #9CA3AF; text-decoration: none; cursor: pointer; } .ds-footer-link:hover { color: #fff; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Executive Brief",
+    "overview": "ThinkBIT Solutions' landing page communicates confidence through clarity. Every element is purposeful — nothing decorative, nothing that doesn't earn its place. The deep navy establishes authority and stability; the orange accent is used sparingly to signal action, not to decorate.\n\nThe design rejects generic template aesthetics (cookie-cutter cards, stock-photo heroes, formulaic layouts) in favor of a bespoke, intentional composition that mirrors the quality ThinkBIT delivers to its clients.",
+    "keyCharacteristics": [
+      "Purposeful restraint — one accent color, one typeface, minimal decoration",
+      "Trust architecture — social proof, hard statistics, and certification badges visible throughout",
+      "Professional confidence — generous whitespace, strong typographic hierarchy, no filler",
+      "Mobile-first intent — sections stack cleanly, padding halves, nav collapses to hamburger"
+    ],
+    "rules": [
+      { "name": "The Rarity Rule", "body": "Orange is reserved for actionable elements — CTAs and clickable links only. It never appears as a decorative border, background fill, or heading color. Its scarcity is what makes it signal.", "section": "colors" },
+      { "name": "The One-Family Rule", "body": "Inter everywhere. No secondary font, no display typeface. Cohesion through consistency.", "section": "typography" },
+      { "name": "The Flat-by-Default Rule", "body": "Surfaces are flat at rest. Shadows are a response to interaction, not a design feature.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do use Deep Navy (#0A2540) for all headings, footers, and the statistics section.",
+      "Do use Vibrant Orange (#F97316) exclusively for CTAs and clickable links.",
+      "Do use the pill shape (border-radius: 9999px) for all CTA buttons.",
+      "Do use 12px rounded corners for cards and containers.",
+      "Do keep all cards flat at rest; use shadow only on hover.",
+      "Do use Inter as the sole font family across all elements.",
+      "Do halve all Y-axis padding at the 768px breakpoint."
+    ],
+    "donts": [
+      "Don't use orange for anything non-actionable (headings, backgrounds, decorative elements).",
+      "Don't use shadows on surfaces at rest — shadows signal interactivity only.",
+      "Don't introduce a second font family or a display typeface.",
+      "Don't use generic stock imagery or template-style layouts.",
+      "Don't use colors, fonts, or radii not defined in this document.",
+      "Don't add animations beyond hover transitions — this is a clean, professional page, not a showcase.",
+      "Don't create dark variants of any section (the page is light by design)."
+    ]
+  }
+}
